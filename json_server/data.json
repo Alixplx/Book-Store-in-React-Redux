@@ -1,0 +1,25 @@
+{
+  "books": [
+    {
+      "title": "javascript",
+      "price": "33",
+      "description": "javascript from 0 to hero",
+      "userName": "user test",
+      "id": 1
+    },
+    {
+      "title": "react js",
+      "price": "90",
+      "description": "learn react js from zero to hero",
+      "userName": "user test",
+      "id": 2
+    },
+    {
+      "title": "next js",
+      "price": "23",
+      "description": "learn next js from zero to hero",
+      "userName": "user test",
+      "id": 3
+    }
+  ]
+}
